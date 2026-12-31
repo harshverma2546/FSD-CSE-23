@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">📚 BookShelf</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#library">Library</a>
+            <a href="#add-book">Add Book</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="tag">YOUR DIGITAL LIBRARY</span>
+            <h1>Discover Your Next <span>Favourite Book.</span></h1>
+            <p>Manage your book collection in one beautiful place.
+               Add, update, explore and organize your books easily.</p>
+            <a href="#library" class="hero-btn">Explore Library →</a>
+        </div>
+        <div class="hero-image">📖</div>
+    </section>
+
+    <main class="container">
+
+        <section class="stats">
+            <div class="stat-card">
+                <span>📚</span>
+                <h2 id="totalBooks">0</h2>
+                <p>Total Books</p>
+            </div>
+
+            <div class="stat-card">
+                <span>✍️</span>
+                <h2 id="totalAuthors">0</h2>
+                <p>Authors</p>
+            </div>
+
+            <div class="stat-card">
+                <span>🏷️</span>
+                <h2 id="totalCategories">0</h2>
+                <p>Categories</p>
+            </div>
+        </section>
+
+        <section class="library-section" id="library">
+            <div class="section-heading">
+                <div>
+                    <span class="tag">COLLECTION</span>
+                    <h2>Our Library</h2>
+                    <p>Explore and manage your favourite books.</p>
+                </div>
+                <a href="#add-book" class="add-btn">+ Add New Book</a>
+            </div>
+
+            <div class="search-bar">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search by title, author or category..."
+                >
+            </div>
+
+            <div id="bookList" class="book-grid"></div>
+        </section>
+
+        <section class="form-section" id="add-book">
+            <span class="tag">BOOK MANAGEMENT</span>
+            <h2 id="formHeading">Add a New Book</h2>
+            <p>Enter the details below to add a book to your library.</p>
+
+            <form id="bookForm">
+                <input type="hidden" id="bookId">
+
+                <div class="form-grid">
+                    <div class="input-group">
+                        <label>Book Title</label>
+                        <input type="text" id="title" placeholder="Enter book title" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Author Name</label>
+                        <input type="text" id="author" placeholder="Enter author name" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Category</label>
+                        <input type="text" id="category" placeholder="Enter category" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Published Year</label>
+                        <input type="number" id="year" placeholder="Enter year" required>
+                    </div>
+                </div>
+
+                <div class="form-buttons">
+                    <button type="submit" class="submit-btn" id="submitBtn">
+                        Add Book
+                    </button>
+                    <button type="button" class="cancel-btn" id="cancelBtn" hidden>
+                        Cancel
+                    </button>
+                </div>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <h2>📚 BookShelf</h2>
+        <p>Making book management simple and beautiful.</p>
+        <p>© 2026 Library Management System</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
